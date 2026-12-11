@@ -1,6 +1,6 @@
 ---
-id: huckster-interface
-title: Huckster Interface
+id: client-interface
+title: Client Interface for CAD Users
 description: The public web UI where suppliers, customers, and employees submit CAD and see whether a part can be produced.
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: install-client
-title: Install Good2Manufacture Client
+title: Good2Manufactured (Client)
 description: Put the Good2Manufacture agent on every Windows, Linux, or macOS machine that holds CAD or GD&T.
 ---
 
@@ -18,27 +18,3 @@ A client without a server cannot evaluate files. Install the server first, then 
 | macOS | macOS 12 or newer, package `good2manufactured` |
 | Memory | 4 GB RAM minimum |
 | Network | Reachable from the server on TCP port 9997 |
-
-## 1. Download the client
-
-Log into the [Admin Panel](https://app.floating-gates.com/dashboard?menu=Admin) or open the [Good2Manufacture download page](https://floating-gates.com/good2manufacture) and take the binary for this operating system.
-
-## 2. Open port 9997
-
-The agent listens on port **9997**. Allow inbound TCP 9997 on the endpoint before you register it.
-
-## 3. Start the agent
-
-Platform-specific steps live in the client chapters:
-
-- [Windows Install](#good2manufactured/install-good2manufactured-win)
-- [Linux Install](#good2manufactured/install-good2manufactured)
-- [macOS Install](#good2manufactured/install-good2manufactured-mac)
-
-## 4. Register the endpoint
-
-Open [Endpoint Setup](https://app.floating-gates.com/?menu=Endpoints), enter the IP of the machine, and set the root directory that holds the CAD library.
-
-![Reachability test](../../src/data/images/docs-images/reachable.png)
-
-When the row is healthy, the server can see the files on that PC and will keep parsing the latest revision.

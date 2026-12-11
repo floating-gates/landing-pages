@@ -1,6 +1,6 @@
 ---
-id: create-your-first-project
-title: Stakeholder view
+id: create-a-project
+title: Create a Project
 ---
 
 This walkthrough takes you through your first project end to end: opening a project, loading a device, and sending it off for a quote. Along the way you'll use the two main surfaces of Gates, the project workspace and the quote launcher.

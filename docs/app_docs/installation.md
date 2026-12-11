@@ -1,6 +1,6 @@
 ---
 id: install
-title: Good2Manufacture Server
+title: Good2Manufacture (Server)
 description: On-premises detection engine that sits behind your firewall and evaluates CAD and GD&T against your Design for Manufacturing rules.
 ---
 
