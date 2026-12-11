@@ -1,6 +1,6 @@
 ---
 id: suspend-the-subscription
-title: Suspend the subscription
+title: Suspend the Subscription
 ---
 
 To suspend the subscription or change the name of the hub, go to [Admin dashboard](https://app.floating-gates.com/?menu=Admin) and use the suspend column.

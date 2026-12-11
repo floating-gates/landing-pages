@@ -1,6 +1,6 @@
 ---
 id: connect-mcp-to-llm
-title: Connect to your LLM
+title: Connect your Agents 
 description: Register the AI Connect MCP server with Claude, Mistral, or OpenAI using your Gates API key.
 ---
 

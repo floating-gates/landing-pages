@@ -1,4 +1,4 @@
-## Core components
+## Gates sotware components
 
 Gates uses automated feasibility checks and rule-based evaluation to identify manufacturing flaws before production begins on the shop floor.
 

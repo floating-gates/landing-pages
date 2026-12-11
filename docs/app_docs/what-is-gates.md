@@ -35,7 +35,7 @@ Gates is delivered as four pieces that work together. The server evaluates files
 
 | Product | What it is |
 | --- | --- |
-| [Huckster Interface](#huckster-interface) | Public web UI for suppliers, customers, and employees to submit CAD and check manufacturability |
+| [Client Interface for CAD Users](#client-interface) | Public web UI for suppliers, customers, and employees to submit CAD and check manufacturability |
 | [Good2Manufacture Server](#what-is-gates/install) | On-premises engine that sits behind your firewall and enforces your DfM playbook |
 | [Good2Manufacture Client](#good2manufactured) | Agent on Windows, Linux, and macOS that exposes the local CAD library to the server |
 | [AI Connect](#mcp) | MCP server that lets Claude, Mistral, or OpenAI agents drive those same checks |

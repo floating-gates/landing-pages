@@ -1,6 +1,6 @@
 ---
 id: automatic-quotations
-title: Automatic Quotations
+title: Economic Analysis
 description: Let the customer qualify themselves and capture only good prospects
 ---
 

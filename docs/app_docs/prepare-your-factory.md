@@ -1,6 +1,6 @@
 ---
 id: prepare-your-factory
-title: Configure Factory to be Used
+title: Configure Factory
 description: Prepare your factory so your customers know what you can do
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: branding
-title: Branding
+title: Branding the Client Interface
 description: How to make the online interface represent your company
 ---
 
