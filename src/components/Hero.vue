@@ -69,17 +69,14 @@ onBeforeUnmount(() => {
   <div class="hero-row flex flex-row w-full px-12 pb-12 items-center justify-center gap-14">
     <div class="hero-copy">
       <h1 class="heading" data-aos="fade-up" data-aos-delay="100">
-        <!-- Autonomous Design Flaws <br> -->
-        <!-- <em>Discovery for Engineers,</em> <br> -->
-        <!-- Suppliers and Customers.<br> -->
         Autonomous Detection  <br>
-        of <em>Discrepancies</em> in CAD  <br>
+        of <em>Problems</em> in CAD  <br>
         and Technical Drawings
         <!-- and Future Maintenance <br> -->
       </h1>
       
       <p class="subheading" data-aos="fade-up" data-aos-delay="130">
-        It's a sofware that performs autonomous document revision (CAD and GD&T) to spot manufacturing issues. Every file in the design deparments encounter a critical checkpoint by which they are either green lit or highlighted for revision.
+        Audits CAD and GD&T, routing every file through one critical checkpoint: green-lit for production or flagged for revision. With tailored entry points for engineering, customers and suppliers, everyone works from the same validated truth, before a single machine starts.
       </p>
       
       <ul class="hero-feature-list" data-aos="fade-up" data-aos-delay="160">
@@ -87,19 +84,19 @@ onBeforeUnmount(() => {
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Spot errors and Standardize adherence to design playbook
+          Spot Manufacturing Errors in your CAD/GD&T Autonomously 
         </li>
         <li>
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Guarantee manufacturability at every stage
+          Guarantee and Monitor Manufacturability at every moment
         </li>
         <li>
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Allow suppliers to follow your design conventions
+          Suppliers and Commissioners follow Design Conventions
         </li>
       </ul>
       
@@ -274,7 +271,7 @@ onBeforeUnmount(() => {
         <div class="panel-progress">
           <div class="panel-card">
             <div class="progress-header mb-2">
-              <span>Spotted Problems:</span>
+              <span>What Went Wrong:</span>
             </div>
             <div style="padding: 0 12px 12px;">
               <div class="check-row">
@@ -764,7 +761,8 @@ onBeforeUnmount(() => {
     line-height: 1.2;
     margin-bottom: 1.8rem;
     margin-top: 1.2rem;
-    max-width: 480px;
+    width: 0;
+    min-width: 100%;
 }
 
 .hero-feature-list {
@@ -781,7 +779,7 @@ onBeforeUnmount(() => {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 0.95rem;
+    font-weight: 600;
 }
 
 .feat-check {

@@ -230,7 +230,8 @@ a {
     font-weight: 700;
     margin-bottom: 1rem;
     /* clamp(min, val, max) */
-    font-size: clamp(1.8rem, 3vw, 4rem); 
+    font-size: 4rem; 
+    /* font-size: clamp(1.8rem, 3vw, 4rem);  */
 }
 
 .heading div {
