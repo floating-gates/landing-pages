@@ -76,7 +76,7 @@ onBeforeUnmount(() => {
       </h1>
       
       <p class="subheading" data-aos="fade-up" data-aos-delay="130">
-        Audits CAD and GD&T, routing every file through one critical checkpoint: green-lit for production or flagged for revision. With tailored entry points for engineering, customers and suppliers, everyone works from the same validated truth, before a single machine starts.
+        Audits CAD and GD&T, routing every file through one critical checkpoint: green-lit for production or flagged for revision. With tailored entry points for engineering, customers, and suppliers, everyone works from the same validated truth before a single machine starts..
       </p>
       
       <ul class="hero-feature-list" data-aos="fade-up" data-aos-delay="160">
@@ -84,29 +84,25 @@ onBeforeUnmount(() => {
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Spot Manufacturing Errors in your CAD/GD&T Autonomously 
+          Spot manufacturing errors in your CAD/GD&T autonomously 
         </li>
         <li>
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Guarantee and Monitor Manufacturability at every moment
+          Guarantee and monitor Manufacturability at every moment
         </li>
         <li>
           <span class="feat-check">
             <SmallCheckIcon width="10" height="10" />
           </span>
-          Suppliers and Commissioners follow Design Conventions
+          Align suppliers and buyers on design conventions
         </li>
       </ul>
       
       <div class="cta-row" data-aos="fade-up" data-aos-delay="190">
-        <a class="btn-primary-cta" :href="app_login_url">
-          Start for Free
-          <ChevronDoubleRight stroke-width="2.5" />
-        </a>
-        <a class="btn-ghost-cta font-bold" :href="demo_url">
-          Demo using Huckster Interface
+        <a class="btn-primary-cta font-bold" :href="demo_url">
+          Try the Huckster Interface
           <ChevronDoubleRight stroke-width="2.5" stroke="currentColor" class="text-brand-dark" width="13" height="13" />
         </a>
       </div>

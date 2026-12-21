@@ -26,6 +26,12 @@ const productRef = ref(null);
 const navRef = ref(null);
 let resizeObserver = null;
 
+function authUrl(view) {
+  if (!app_login_url) return `?view=${encodeURIComponent(view)}`;
+  const separator = app_login_url.includes("?") ? "&" : "?";
+  return `${app_login_url}${separator}view=${encodeURIComponent(view)}`;
+}
+
 // Toggle Handlers
 function toggleResources() {
   isResourcesMenuOpen.value = !isResourcesMenuOpen.value;
@@ -121,7 +127,7 @@ onUnmounted(() => {
           <ul class="site-menu main-menu">
             <li><a href="/" class="pages-link" @click="closeMenu">Home</a></li>
             <li><a href="/product" class="pages-link" @click="closeMenu">How it Works</a></li>
-            
+
             <!-- PRODUCTS DROPDOWN -->
             <li
               ref="productRef"
@@ -132,6 +138,7 @@ onUnmounted(() => {
               <button
                 type="button"
                 class="nav-link dropdown-toggle"
+                :aria-expanded="isProductMenuOpen"
                 @click="toggleProduct"
               >
                 <span>Product</span>
@@ -184,7 +191,7 @@ onUnmounted(() => {
             <li><a href="/pricing" class="pages-link" @click="closeMenu">Pricing</a></li>
             <li><a href="/mission" class="pages-link" @click="closeMenu">Mission</a></li>
             <li><a href="/faq" class="pages-link" @click="closeMenu">FAQ</a></li>
-            
+
             <!-- RESOURCES DROPDOWN -->
             <li
               ref="resourcesRef"
@@ -231,7 +238,13 @@ onUnmounted(() => {
                       </div>
                     </a>
 
-                    <a :href="survey_link" class="dropdown-item" @click="closeMenu">
+                    <a
+                      :href="survey_link"
+                      class="dropdown-item"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      @click="closeMenu"
+                    >
                       <div class="item-icon">
                         <component :is="SurveyIcon" width="18" height="18" />
                       </div>
@@ -248,14 +261,11 @@ onUnmounted(() => {
 
           <div class="button-group mr-2">
             <ul class="site-menu button-menu">
-              <li class="cta-primary">
-                <a
-                  :href="app_login_url"
-                  class="text-brand-dark"
-                  @click="closeMenu"
-                >
-                  Login
-                </a>
+              <li class="auth-item auth-login">
+                <a :href="authUrl('login')" @click="closeMenu">Log in</a>
+              </li>
+              <li class="auth-item auth-register">
+                <a :href="authUrl('register')" @click="closeMenu">Get Started for Free</a>
               </li>
             </ul>
           </div>
@@ -283,6 +293,56 @@ onUnmounted(() => {
   color: var(--theme-color);
 }
 
+/* Auth Buttons (Desktop & Mobile) */
+.button-menu {
+  gap: 0.625rem;
+}
+
+.auth-item a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.auth-item a:focus-visible,
+.dropdown-toggle:focus-visible {
+  outline: 2px solid var(--theme-color-orange, #f97316);
+  outline-offset: 2px;
+}
+
+/* Secondary: quiet returning-user action */
+.auth-login a {
+  color: #334155;
+  background: transparent;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+}
+
+.auth-login a:hover {
+  color: var(--theme-color);
+  border-color: rgba(15, 23, 42, 0.32);
+  background: rgba(15, 23, 42, 0.04);
+}
+
+/* Primary: focal conversion action */
+.auth-register a {
+  color: #ffffff;
+  color: var(--theme-color-white);
+  background: var(--theme-color);
+  border: 1px solid transparent;
+}
+
+.auth-register a:hover {
+  filter: brightness(0.95);
+}
+
 /* Desktop Styles */
 @media (min-width: 769px) {
   .site-nav {
@@ -300,14 +360,14 @@ onUnmounted(() => {
     border: 1px solid rgba(226, 232, 240, 0.8);
     z-index: 1000;
   }
-  
+
   .nav-wrapper {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0.75rem 1.5rem;
   }
-  
+
   .dropdown-menu {
     position: absolute;
     top: calc(100% + 16px);
@@ -321,7 +381,7 @@ onUnmounted(() => {
     border: 1px solid rgba(226, 232, 240, 0.8);
     z-index: 9999;
   }
-  
+
   /* Triangle Pointer */
   .dropdown-menu::before {
     content: "";
@@ -346,7 +406,7 @@ onUnmounted(() => {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 14px 14px; 
+  padding: 14px 14px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -462,19 +522,19 @@ onUnmounted(() => {
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
     z-index: 1000;
   }
-  
+
   .nav-wrapper {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0.65rem 1rem;
   }
-  
+
   .logo-img {
     height: 30px;
     width: auto;
   }
-  
+
   .hamburger {
     display: flex;
     flex-direction: column;
@@ -488,7 +548,7 @@ onUnmounted(() => {
     height: 44px;
     z-index: 1002;
   }
-  
+
   .hamburger span {
     width: 24px;
     height: 3px;
@@ -496,11 +556,11 @@ onUnmounted(() => {
     border-radius: 2px;
     transition: 0.3s;
   }
-  
+
   .hamburger span.open:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
   .hamburger span.open:nth-child(2) { opacity: 0; }
   .hamburger span.open:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
-  
+
   .menu-backdrop {
     display: block;
     position: fixed;
@@ -508,14 +568,14 @@ onUnmounted(() => {
     background: rgba(0, 0, 0, 0.25);
     z-index: 999;
   }
-  
+
   .menu-container {
     position: fixed;
-    top: 62px;
+    top: var(--header-offset, 62px);
     left: 0;
     right: 0;
     background: white;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
     flex-direction: column;
     align-items: stretch;
     padding: 0 1rem;
@@ -528,29 +588,29 @@ onUnmounted(() => {
     transition: max-height 0.3s ease, opacity 0.25s ease, transform 0.25s ease, padding 0.25s ease;
     z-index: 1000;
   }
-  
+
   .menu-container.mobile-open {
     display: flex;
-    max-height: calc(100vh - 62px);
+    max-height: calc(100vh - var(--header-offset, 62px));
     opacity: 1;
     transform: translateY(0);
     padding: 1.25rem 1rem;
     pointer-events: auto;
   }
-  
+
   .main-menu {
     flex-direction: column;
     align-items: stretch;
     gap: 0.5rem;
   }
-  
+
   .dropdown-toggle {
     width: 100%;
     justify-content: space-between;
     padding: 14px 14px;
     font-size: 1rem;
   }
-  
+
   .dropdown-menu {
     position: static;
     box-shadow: none;
@@ -561,14 +621,15 @@ onUnmounted(() => {
     padding: 0.25rem 0 0.25rem 0.5rem;
   }
 
-  .cta-primary a {
-    display: block;
-    text-align: center;
+  .button-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .auth-item a {
+    width: 100%;
     padding: 0.75rem 1rem;
-    border: 1.5px solid var(--theme-color);
-    border-radius: 10px;
-    font-weight: 600;
-    text-decoration: none;
   }
 }
 </style>
