@@ -45,7 +45,7 @@ const pricingPlans = computed(() => [
         price: formatPrice(display_price_list[0].price, 0),
         suffix: "",
         features: [
-            '<a href="/huckster-interface" class="underline hover:opacity-80">Huckster Interface</a> to funnel Customers',
+            '<a href="/huckster-interface" class="underline hover:opacity-80">Huckster Interface</a>',
             '<a href="/mcp" class="underline hover:opacity-80">MCP server for Agent</a>',
             "Software Defined Factory",
             "Projects available to AI training"

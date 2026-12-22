@@ -104,18 +104,13 @@ onBeforeUnmount(() => {
 <template>
 <div class="faq-section product-hero flex flex-row w-full items-center justify-center min-h-screen"
      :style="{ backgroundImage: `url(${background})` }">
- 
-    <div class="product-copy">
-      <!-- <h3> -->
-      <!--   <em>Good2Manufacture is a set of tools for your Agents/Engineers to discover issues in your CAD</em> <br>
-        -->
-      <!-- </h3> -->
+  <div class="product-copy">
       <h1 class="heading"
           data-aos="fade-up"
           data-aos-delay="100">
-        <em>Search</em> across your entire factory network<br>
-        <em>Verify</em> your CAD models and GD&amp;T<br>
-        <em>Accept</em> file drops from your customers<br>
+        <em>Verify</em> CAD models and GD&amp;T<br>
+        <em>Search</em> them across the factory network<br>
+        <em>Funnel</em> from your customers and supplier <br>
         <em>Get warned</em> the moment issues are found<br>
       </h1>
       
