@@ -1,5 +1,5 @@
 ---
-id: install-client
+id: install-daemon
 title: Good2Manufactured (Client)
 description: Put the Good2Manufacture agent on every Windows, Linux, or macOS machine that holds CAD or GD&T.
 ---
