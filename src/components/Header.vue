@@ -12,6 +12,7 @@ import {
   DropdownCaret,
   ArticlesIcon,
   BookIcon,
+  ServerIcon,
   SurveyIcon,
 } from "../helper/icons_generator.js";
 
@@ -235,6 +236,16 @@ onUnmounted(() => {
                       <div class="item-text">
                         <span class="item-title">Documentation</span>
                         <span class="item-desc">API references & system setup</span>
+                      </div>
+                    </a>
+
+                    <a href="/services" class="dropdown-item" @click="closeMenu">
+                      <div class="item-icon">
+                        <component :is="ServerIcon" width="18" height="18" />
+                      </div>
+                      <div class="item-text">
+                        <span class="item-title">Services</span>
+                        <span class="item-desc">Enterprise deployment & factory install</span>
                       </div>
                     </a>
 
